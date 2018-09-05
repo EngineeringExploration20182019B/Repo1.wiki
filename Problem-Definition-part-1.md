@@ -1,9 +1,12 @@
-Need statement: Cargo from one multi-storied building is to be transferred to another. Unfortunately bringing the cargo down and up in another building is time and energy consuming. Design a solution to transfer the cargo to other building directly
-1. Designers:  Team 1
-2. Clients: Team 1
-3. Users: Team 1
+**Need statement:** Cargo from one multi-storied building is to be transferred to another. Unfortunately bringing the cargo down and up in another building is time and energy consuming. Design a solution to transfer the cargo to other building directly
 
-|SL.NO|This question helps the designer |Answers|Establish clients objectives/constraints/functions|
+**1. Designers:**  Team 1
+
+**2. Clients:** Team 1
+
+**3. Users:** Team 1
+
+|**SL.NO**|**This question helps the designer** |**Answers**|**Establish clients objectives/constraints/functions**|
 |-----|-----------------------------------|-------|--------------------------------------------------|
 1.|Who all will use it?|Age above 20yrs |Establish clients objectives|
 2.|It should be portable or not necessary?|it should be portable |Establish clients objectives|	
@@ -19,7 +22,7 @@ Need statement: Cargo from one multi-storied building is to be transferred to an
 
 Obtain the information through basic survey and customer interaction and arrive at requirements
 
- |SL.NO|Observation and from Lit. Survey|Requirements|
+ |**SL.NO**|**Observation and from Lit. Survey**|**Requirements**|
  |-----|--------------------------------|------------|
 |1.|Based on cost survey in market|Cost of cargo should not exceed Rs.4000|
 |2.|According to gathered information of  weight	|The weight of cargo should not be more than 1.5kg|
