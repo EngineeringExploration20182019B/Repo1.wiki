@@ -1,0 +1,29 @@
+Need statement: Cargo from one multi-storied building is to be transferred to another. Unfortunately bringing the cargo down and up in another building is time and energy consuming. Design a solution to transfer the cargo to other building directly
+1. Designers:  Team 1
+2. Clients: Team 1
+3. Users: Team 1
+
+|SL.NO|This question helps the designer |Answers|Establish clients objectives/constraints/functions|
+|-----|-----------------------------------|-------|--------------------------------------------------|
+1.|Who all will use it?|Age above 20yrs |Establish clients objectives|
+2.|It should be portable or not necessary?|it should be portable |Establish clients objectives|	
+3.|In which material it should be built?|light weight  |Establish clients objectives|	
+4.|How much should be the weight?|1-1.5kg |Establish clients objectives|	
+5.|At what cost should it be done?|4000 |constraints|
+6.|What are the dimensions?|The cargo size should be around 10cmX15cm|constraints|	
+7.|What is the height?| height of 15cm |constraints|	
+8.|What is the range it should have?|1 meter|constraints|	
+9.|Should it have sensors?|yes |functions|	
+10.|Should it move itself?|yes |functions|	
+11.|Elevator should be used?|yes |functions|	
+
+Obtain the information through basic survey and customer interaction and arrive at requirements
+
+ |SL.NO|Observation and from Lit. Survey|Requirements|
+ |-----|--------------------------------|------------|
+|1.|Based on cost survey in market|Cost of cargo should not exceed Rs.4000|
+|2.|According to gathered information of  weight	|The weight of cargo should not be more than 1.5kg|
+|3.|Materials used in making|Light weight materials|
+|4.|Usage of  cargo|Workers of age >18|
+|5.|Parts of cargo|Replaceable|
+
