@@ -5,12 +5,12 @@ We have searched through YouTube, videos and Google website about cargo robot fr
    Humans spend a lot of time carrying things. We don't like carrying things. Making a fully autonomous delivery robot is a very hard problem. Cargo robot has to be prepared to operate all alone in unstructured environments, and it has to do so both reliably and efficiently. There are many situations where such a cargo carrying robot would be handy. Example: like most people who eat food, to buy groceries. People live within a mile or so of a grocery store, and it would be good for their health and the environment to walk there and back. But walking places limits on what they can buy because they have to haul it back with us. Carrying a gallon of milk a mile in a bag is super annoying, and what about the rest of their groceries? So they end up driving instead. That's where cargo robot would come in.
 
 ## 2).What are the existing solutions to the problem?
-GITA
-Cargo Robot G4
-Cargo robot used for local delivery
-JCB Access
-Cargo robot platform  truck 
-Forklift
+* GITA
+* Cargo Robot G4
+* Cargo robot used for local delivery
+* JCB Access
+* Cargo robot platform  truck 
+* Forklift
 
 ## 3).Have you gone through any DIY projects?
 Yes   
