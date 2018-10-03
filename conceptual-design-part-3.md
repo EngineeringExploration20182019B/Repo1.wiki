@@ -2,7 +2,7 @@
 
 |Usecase 1|Subfunctional list|
 |---------|------------------|
-|Instruct the machine|* Action done by user|
+| Instruct the machine|**Action done by user**|
 ||1)On the machine i.e,cargo|
 ||2)Direct it to move|
 ||* Action done by machine|
