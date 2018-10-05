@@ -1,0 +1,1 @@
+### we are asked to design a simple device to carry a cargo from one multi-storied building to another multi-storied building . our team proposes four solutions to the problem. below are the concepts developed
