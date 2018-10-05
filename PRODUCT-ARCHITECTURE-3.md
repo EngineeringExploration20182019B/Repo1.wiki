@@ -18,4 +18,7 @@
 |3|Easy to use|+|Human labour is not required, gravitational force is used to crush|
 |3|Safety|++|It is sustainable and durable compared to other three|
 |4|Affordable|-|It has more cost |
-|4|Portable|+|It is used for many building
+|4|Portable|+|It is used for many buildings or used anywhere|
+|4|Power efficient|+|It requires less power|
+|4|Easy to use|-|More energy of human labour is used|
+|4|Safety|--|Hand is used more than machine|
