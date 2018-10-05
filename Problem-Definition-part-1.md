@@ -30,3 +30,14 @@ Obtain the information through basic survey and customer interaction and arrive 
 |4.|Usage of  cargo|Workers of age >18|
 |5.|Parts of cargo|Replaceable|
 
+# 1.1 Identify Clint's objectives
+
+Step 1: Prepare a list of design objectives
+
+SL.No.|Objectives|
+------|----------|
+1)|Affordable|
+2)|Portable|
+3)|Power efficient|
+4)|Easy to use|
+6)|Safe|
