@@ -1,0 +1,18 @@
+###Justifications. 
+
+|Design|objective|score|justify|
+|------|---------|-----|-------|
+|1|Affordable|0|It has more cost than all three|
+|1|Portable |0|It is restricted to some buildings (1 or 2)|
+|1|power efficient|0|It requires more power than the three|
+|1|Easy to use|-|It has more complicated process so labour could not use easily /friendly|
+|1|Safety|0|It is not sustainable|
+|2|Affordable|        |Datam|
+|2|Portable|          |Datam|
+|2|Power efficient|     |Datam|
+|2|Easy to use|      |Datam|
+|2|Safety|         |Datam|
+|3|Affordable|++|It has less cost other than three|
+|3|Portable|+|It has used for many buildings(more than)|
+|3|Power efficient|++|It requires less power than the other three|
+|3|Easy to use|+|Human labo
