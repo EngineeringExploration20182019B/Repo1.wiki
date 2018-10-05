@@ -11,18 +11,21 @@ Table 1 Information Collected by various sources.
 
 6)What direct solutions are available for the need statements given for you? List all those solutions with images and brief description with proper citation. 
 
-https://www.piaggiofastforward.com/gita
-Figure (1):Gita.
-Gita robot can follow us around our things. It is 26 inch tall and it can carry up to 40 pounds cargo in it. It can travel up to bicycle speed. 
+ ![](https://media.wired.com/photos/59267668af95806129f4f861/master/w_582,c_limit/Gita1.jpg)
+                                      
+                                     Figure (1):Gita.
+ Gita robot can follow us around our things. It is 26 inch tall and it can carry up to 40 pounds cargo in it. It can travel up to bicycle speed. 
 
-https://goo.gl/images/59dn5F
+![](http://www.tuvie.com/wp-content/uploads/grocery-delivering-robot-by-starship-technologies2.jpg)
 
-Figure [2]:- Star ship robot delivery:
+              Figure [2]:- Star ship robot delivery:
+
 Users can order the robot service through an app – a software program -- on a Smartphone.
 
 https://www.multirotor.net/de/flugsysteme/cargo-robot-g4
 
 Figure [3]:- Cargo Robot G4:
+
 Smart factories versatile flying system with electric gripper
 
 https://www.google.co.in/amp/s/learningenglish.voanews.com/amp/3944909.html
