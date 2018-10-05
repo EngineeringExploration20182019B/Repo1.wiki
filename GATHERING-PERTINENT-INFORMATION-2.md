@@ -1,4 +1,4 @@
-5)Make sure that the information you collect are recent enough.
+### 5)Make sure that the information you collect are recent enough.
 
 Table 1 Information Collected by various sources.
 
@@ -9,7 +9,7 @@ Table 1 Information Collected by various sources.
 |3|Sensors|Sensors basic types, their workingprinciple andapplications.Resistive Sensors:Resistive Sensors. Aresistive sensor is a transducer orelectromechanical device that converts amechanical change such as displacement into an electrical signal that can be monitored.|https://www.slideshare.net/_Yasir_/sensorsbasictypes-theirworkingprincipleandapplications|
 |4|Electronicspeedcontroller|ThetermESCstandsforan“electronicspedcontrol isanelectroniccircuit used to change the speed of an electric motor, its route and also to perform asadynamicbrake. These are frequently usedonradio controlledmodelswhichareelectrically powered, with thechangemost frequentlyusedforbrushlessmotors basicallyprovidingan electronicallyproduced3phaseelectricpower low voltage source of energy for the motor. An ESC canbeaseparate unit which lumps intothethrottle receiver control channelorunited into the receiver itself, as is the situation in most toy-grade R/C vehicles. Some R/C producers that connect exclusive hobbyist electronics in their entry-level vehicles, containers or aircraft useinvolvedelectronicsthatcombinethetwo onasolecircuitboard.|https://www.elprocus.com/electronicspeedcontrolescworkingapplications/|
 
-6)What direct solutions are available for the need statements given for you? List all those solutions with images and brief description with proper citation. 
+### 6)What direct solutions are available for the need statements given for you? List all those solutions with images and brief description with proper citation. 
 
  ![](https://media.wired.com/photos/59267668af95806129f4f861/master/w_582,c_limit/Gita1.jpg)
                                       
@@ -40,7 +40,7 @@ https://www.scot-jcb.com/heavy-machinery/
 Figure (6):crane.
 Cranes can use a combination of simple machine to gain mechanical advantages and      lift objects. The cranes beam is balanced at the fulcrum with a smaller amount of force.
 
-7)Observe in local market,online market,andvariouslabsofthecollee and in and around yourlocalityto findoutrelevanthintsandideaswhichcanbehelpfulforyourproject.Listoutatleast5suchobservations, for eachobservationgiveabriefdescription with images.
+### 7)Observe in local market,online market,andvariouslabsofthecollee and in and around yourlocalityto findoutrelevanthintsandideaswhichcanbehelpfulforyourproject.Listoutatleast5suchobservations, for eachobservationgiveabriefdescription with images.
 
 1)The cargo robot has in built sensors. Gita robot has in built of the type of the cargo robot they can become our best grocery partner. This gita robot can follow us around our things .it is 26 inch tall and it can carry up to 40 pounds cargo in it. It can travel up to bicycle speed. It also has a white belt which we can wear and make it follow us through sensors. It has camera system to analyze the maps. It was officially launched in u.s on 2nd February. 
 https://www.piaggiofastforward.com/gita. 
@@ -68,7 +68,7 @@ Dispatch [4]
 https://www.google.co.in/amp/s/learningenglish.voanews.com/amp/3944909.html
 Marble [5]
 	
-8] Calculating the cost estimation for the existing solution. 
+### 8] Calculating the cost estimation for the existing solution. 
 * Cost estimation.    
 * 4 brushless motors =1000.  
 * 4 ,12mm propeller=600.  
