@@ -51,3 +51,9 @@ Objectives|Cost|User friendly|Power efficient|Safety|
 Cost|****|0|0|1|
 User friendly|1|****|0|1|
 Power efficient|1|1|****|0|
+Safety|0|0|1|****|
+
+Rank the objectives in order of decreasing value of importance and the list is;
+1. Power efficient
+2. User friendly
+3. Safety
