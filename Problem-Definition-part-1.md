@@ -57,3 +57,8 @@ Rank the objectives in order of decreasing value of importance and the list is;
 1. Power efficient
 2. User friendly
 3. Safety
+
+# 1.2 Prioritize the identified design objectives
+
+Priority among various objects is set through a technique called Pair-wise Comparison Chat(PCC)
+
