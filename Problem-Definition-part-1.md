@@ -62,3 +62,26 @@ Rank the objectives in order of decreasing value of importance and the list is;
 
 Priority among various objects is set through a technique called Pair-wise Comparison Chat(PCC)
 
+Objectives|Cost|User friendly|Power efficient|Safety|
+----------|----|------------------------|---------------|------|
+Cost|****|0|0|1|
+User friendly|1|****|0|1|
+Power efficient|1|1|****|0|
+Safety|0|0|1|****|
+
+Rank the objectives in order of decreasing value of importance and the list is;
+1. Power efficient
+2. User friendly
+3. Safety
+4. Cost
+
+Based on the information gathered through interaction with client, initial survey and completing phase 1.1 the problem definition is formulated as follows
+
+Problem definition version 1.1|
+------------------------------|
+Design a stable cargo which helps in transferring goods from one multi-storied building to another. It should also be power efficient and user friendly.|
+
+
+# 1.2 Identify constraints
+1. Cost of cargo should not exceed Rs.4000
+2. The cargo should be power efficient.
