@@ -5,10 +5,10 @@
 #  TASK 2.7:In the above table draw the selection path showing the concepts.Draw the four conceptual models below
 
 ###   CONCEPT-1
-  ![](https://user-images.githubusercontent.com/42766475/46356286-12e65a80-c680-11e8-8e43-5b8426fa34dc.jpeg)
+  ![](https://user-images.githubusercontent.com/42766475/46546414-9ef9bb80-c8e6-11e8-84b4-792a6039983a.jpg)
 
 ###   CONCEPT-2                                              
-  ![](https://user-images.githubusercontent.com/42766475/46364702-33b8ab00-c694-11e8-8e9f-d481fe7fcd81.jpeg)
+  
 
 ###  CONCEPT-3
   ![](https://user-images.githubusercontent.com/42766475/46357944-86d63200-c683-11e8-80f0-149a0ae1f0f4.jpeg)
