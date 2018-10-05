@@ -41,3 +41,13 @@ SL.No.|Objectives|
 3)|Power efficient|
 4)|Easy to use|
 6)|Safe|
+
+# 1.2 Prioritize the identified design objectives
+
+Priority among various objects is set through a technique called Pair-wise Comparison Chat(PCC)
+
+Objectives|Cost|User friendly|Power efficient|Safety|
+----------|----|------------------------|---------------|------|
+Cost|****|0|0|1|
+User friendly|1|****|0|1|
+Power efficient|1|1|****|0|
