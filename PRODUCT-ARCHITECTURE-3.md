@@ -15,4 +15,7 @@
 |3|Affordable|++|It has less cost other than three|
 |3|Portable|+|It has used for many buildings(more than)|
 |3|Power efficient|++|It requires less power than the other three|
-|3|Easy to use|+|Human labo
+|3|Easy to use|+|Human labour is not required, gravitational force is used to crush|
+|3|Safety|++|It is sustainable and durable compared to other three|
+|4|Affordable|-|It has more cost |
+|4|Portable|+|It is used for many building
