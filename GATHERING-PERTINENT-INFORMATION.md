@@ -55,8 +55,9 @@ Refer to below  portals/websites or any other such portals .find at least  15 We
 * Robotic arms
 * Electronic speed controller
 ROBOTIC ARM
+![](https://www.trossenrobotics.com/Shared/Images/Product/PincherX-100-Robot-Arm/pin100_1.jpg)
 
-Figure[a]: designed of robotic arm
+                                 Figure[a]: designed of robotic arm
 * Usually the robots are made of electro-mechanical machines, it is instructed by computer & programming of electronic. The robots are controlled by remote, semi-autonomous & autonomous nowadays it is using very widely in many tasks like cleaning drains, in warfare, in household appliance, building cars and many more. 
 * In the process of implementation, the software commands are considered that is controls the actions of robot & it gives the instructions or information to perform the required tasks. When robotic programs are written by software, then it has able to implement the commands & gain the exact errands. 
 * Haptic either technology of haptic is a technology if tactile feedback, which takes the touch sense advantages by assigning the force, motion either vibration to the users. This simulation of mechanical can be assist in the objects of virtual creation in the simulations of computers & to control like as objects of virtual & to improve the machines of remote control & devices. It has described the touch sense what the graphics of computer has did for vision. The device of haptic can incorporate sensors of tactile that is measure the force, it is extracted by the-user interface. This haptic technology has made to investigate how the touch sense of human is works by allowing-the cautiously design is controlled the objects of virtual haptic. This use of object is to steadily probe the haptic of human capabilities, otherwise, which would be very conflict to gain. In this research contributed the tools to understanding of how its touch has work & its underlying the functions of brain. This technology has involved the mechanical elements & engineering of electrical also theory of control, computing & presently intelligence of artificial (Selig et al 1992).
@@ -71,7 +72,9 @@ Some Application of robotic arms are – it is use to heavy objects lift place f
 * Operates in Both Directions
 * All Ball Bearing Construction
 * Brush Life 3,000 Hrs Minimum
-* Ambient Temp 40 degrees 
+* Ambient Temp 40 degrees
+
+![](https://sc02.alicdn.com/kf/HTB1NpJfdjbguuRkHFrdq6z.LFXaU/36V-48V-DC-Traction-Motor-with-brush.jpg_220x220.jpg) 
 
 
                        Figure[b]: DC motor (DC motor front, 2014)
@@ -94,9 +97,10 @@ Some Application of robotic arms are – it is use to heavy objects lift place f
 
 Table [A]: Arduino Uno Specifications (Chanda et al., 2016)
 
+![](https://a.pololu-files.com/picture/0J7808.600x480.jpg?810c5e85aeb9493d9ec9fed8abe68464)
 
- 
-                Figure[c]: Arduino Uno  CITATION Ard14 \l 1033 (Arduino Uno Front, 2014)
+
+                    Figure[c]: Arduino Uno  CITATION Ard14 \l 1033 (Arduino Uno Front, 2014)
 
 
 
@@ -112,8 +116,11 @@ Table [A]: Arduino Uno Specifications (Chanda et al., 2016)
 |Resolution|1 cm|
 |Trigger Pulse Width|10 µs|
 |Outline Dimension|43x20x15 mm|
-Table [B]: Ultrasonic Specifications  CITATION Dig16 \l 1033 (Analog Devices, 2016)
-![](https://www.fabtolab.com/image/cache/data/Sensors/Distance/US-015-front-900x700.jpg)
 
-Figure[d]: Ultrasonic (Ultrasonic front, 2016)
+Table [B]: Ultrasonic Specifications  CITATION Dig16 \l 1033 (Analog Devices, 2016)
+
+
+![](https://www.te.com/content/dam/te-com/product-category/191733.jpg/jcr:content/renditions/product-category.jpg)
+
+                            Figure[d]: Ultrasonic (Ultrasonic front, 2016)
 
