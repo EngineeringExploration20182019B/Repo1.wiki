@@ -113,7 +113,7 @@ Table [A]: Arduino Uno Specifications (Chanda et al., 2016)
 |Trigger Pulse Width|10 µs|
 |Outline Dimension|43x20x15 mm|
 Table [B]: Ultrasonic Specifications  CITATION Dig16 \l 1033 (Analog Devices, 2016)
-
+![](https://www.fabtolab.com/image/cache/data/Sensors/Distance/US-015-front-900x700.jpg)
 
 Figure[d]: Ultrasonic (Ultrasonic front, 2016)
 
