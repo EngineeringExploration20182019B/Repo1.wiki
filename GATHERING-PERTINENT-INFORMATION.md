@@ -139,12 +139,12 @@ Table 1 Information Collected by various sources.
 
  ![](https://media.wired.com/photos/59267668af95806129f4f861/master/w_582,c_limit/Gita1.jpg)
                                       
-                                     Figure (1):Gita.
+                                        Figure (1):Gita.
  Gita robot can follow us around our things. It is 26 inch tall and it can carry up to 40 pounds cargo in it. It can travel up to bicycle speed. 
 
 ![](http://www.tuvie.com/wp-content/uploads/grocery-delivering-robot-by-starship-technologies2.jpg)
 
-              Figure [2]:- Star ship robot delivery:
+                       Figure [2]:- Star ship robot delivery:
 
 Users can order the robot service through an app – a software program -- on a Smartphone.
 
