@@ -80,7 +80,7 @@ Some Application of robotic arms are – it is use to heavy objects lift place f
 
                                            ### Arduino Uno
 
-  UNO is a microcontroller in light of ATmega328P. It has 14 computerized input-yield pins; 6 pins are for PWM yields, 6 pins go about as simple information pins. 16 MHz precious stone USB connector control jack is appended, comprise of LCSP header and reset catch. UNO contains everything expected to help any ordinary microcontroller (μC). In UNO associations can be built up by interfacing Arduino to PC with a USB link, control with air conditioning to DC connector can be given or battery to begin. Arduino is a firm which plan equipment, μC based packs for building advanced gadgets and intelligent items that would percept be able to and control physical gadgets. It builds up a serial correspondence interface for stacking programs from PC through USB. Underneath records a portion of the essential particulars of this board:
+*   UNO is a microcontroller in light of ATmega328P. It has 14 computerized input-yield pins; 6 pins are for PWM yields, 6 pins go about as simple information pins. 16 MHz precious stone USB connector control jack is appended, comprise of LCSP header and reset catch. UNO contains everything expected to help any ordinary microcontroller (μC). In UNO associations can be built up by interfacing Arduino to PC with a USB link, control with air conditioning to DC connector can be given or battery to begin. Arduino is a firm which plan equipment, μC based packs for building advanced gadgets and intelligent items that would percept be able to and control physical gadgets. It builds up a serial correspondence interface for stacking programs from PC through USB. Underneath records a portion of the essential particulars of this board:
 
 |Microcontroller| ATmega328|
 |---------------|----------| 
@@ -100,8 +100,8 @@ Table [A]: Arduino Uno Specifications (Chanda et al., 2016)
 
 
 
-Ultrasonic Sensor HC-sr04
-  This sensor is connected to distinguish the separation of the hindrance from the robot. It utilizes sonar to oversee separation of a question. It initiates non-contact extend recognition and give stable perusing in a simple to utilize bundle. Its range changes from 2 cm to 400 cm or 1'' to 13 feet. Sensor isn't influenced by daylight or dark material however it is hard to recognize the separation from any delicate material like fabric. It is a mix of both ultrasonic transmitter and beneficiary module. Its yield is significantly bothered by Resound flag, so the yield never goes Low if Reverberate isn't gotten. Indeed, even timeout parameters are expected to modify the yield as per the client goals. Its determination is 0.3 cm and trigger info beat width is 10 μS.
+                                        ### Ultrasonic Sensor HC-sr04
+*   This sensor is connected to distinguish the separation of the hindrance from the robot. It utilizes sonar to oversee separation of a question. It initiates non-contact extend recognition and give stable perusing in a simple to utilize bundle. Its range changes from 2 cm to 400 cm or 1'' to 13 feet. Sensor isn't influenced by daylight or dark material however it is hard to recognize the separation from any delicate material like fabric. It is a mix of both ultrasonic transmitter and beneficiary module. Its yield is significantly bothered by Resound flag, so the yield never goes Low if Reverberate isn't gotten. Indeed, even timeout parameters are expected to modify the yield as per the client goals. Its determination is 0.3 cm and trigger info beat width is 10 μS.
 
 |Supply voltage|5 v|
 |--------------|---|
