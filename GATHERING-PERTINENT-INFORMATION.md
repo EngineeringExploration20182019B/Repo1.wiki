@@ -58,11 +58,13 @@ ROBOTIC ARM
 ![](https://www.trossenrobotics.com/Shared/Images/Product/PincherX-100-Robot-Arm/pin100_1.jpg)
 
                                  Figure[a]: designed of robotic arm
+
 * Usually the robots are made of electro-mechanical machines, it is instructed by computer & programming of electronic. The robots are controlled by remote, semi-autonomous & autonomous nowadays it is using very widely in many tasks like cleaning drains, in warfare, in household appliance, building cars and many more. 
 * In the process of implementation, the software commands are considered that is controls the actions of robot & it gives the instructions or information to perform the required tasks. When robotic programs are written by software, then it has able to implement the commands & gain the exact errands. 
 * Haptic either technology of haptic is a technology if tactile feedback, which takes the touch sense advantages by assigning the force, motion either vibration to the users. This simulation of mechanical can be assist in the objects of virtual creation in the simulations of computers & to control like as objects of virtual & to improve the machines of remote control & devices. It has described the touch sense what the graphics of computer has did for vision. The device of haptic can incorporate sensors of tactile that is measure the force, it is extracted by the-user interface. This haptic technology has made to investigate how the touch sense of human is works by allowing-the cautiously design is controlled the objects of virtual haptic. This use of object is to steadily probe the haptic of human capabilities, otherwise, which would be very conflict to gain. In this research contributed the tools to understanding of how its touch has work & its underlying the functions of brain. This technology has involved the mechanical elements & engineering of electrical also theory of control, computing & presently intelligence of artificial (Selig et al 1992).
 * Based on the American institute of robotic, the robots are re-programmable; it has designed multifunctional manipulator to move the materials, tools, parts either some specialized devices via the variables motions by programed for the variety performance of task. Interact the robots with their-environment; it is very significant object in the robot development. This type of interactions are generally accomplished by some means arm sort & device of gripping either effectors of end. In the robotic-arms, it has also arms and some few-joints like arms of human, in further to elbow, wrist & shoulder coupled-with the joints of fingers. There are so many joints like human body. 
 Some Application of robotic arms are – it is use to heavy objects lift place from one place to other place, as well it is uses to lift the nuclear-wastes without harm the human, and it is used as the external surgeon limbs while the conflict retinal either surgeries of heart.
+
 ### DC motor
 * Current engine is an electric engine which is equipped for dealing with mechanical developments by changing over regular vitality. DC engine takes electrical vitality and produces mechanical vitality. Dc engines are typically alluded to as power gadgets, which are particularly utilized as a part of auto mobiles, nourishment blenders thus in robots. It is an electrical machine convertor which changes over DC electric energy to mechanical power and fundamentally depends on the powers made by attractive field. It has either electro mechanical or gadgets as interior system to intermittently alter the course of the present stream, generally delivers rotatory movement while some create compel specifically and movement in the straight line.
 
@@ -76,12 +78,13 @@ Some Application of robotic arms are – it is use to heavy objects lift place f
 
 ![](https://sc02.alicdn.com/kf/HTB1NpJfdjbguuRkHFrdq6z.LFXaU/36V-48V-DC-Traction-Motor-with-brush.jpg_220x220.jpg) 
 
-
-                       Figure[b]: DC motor (DC motor front, 2014)
-
+                           Figure[b]: DC motor (DC motor front, 2014)
 
 
-                                           ### Arduino Uno
+
+
+
+ ### Arduino Uno
 
 *   UNO is a microcontroller in light of ATmega328P. It has 14 computerized input-yield pins; 6 pins are for PWM yields, 6 pins go about as simple information pins. 16 MHz precious stone USB connector control jack is appended, comprise of LCSP header and reset catch. UNO contains everything expected to help any ordinary microcontroller (μC). In UNO associations can be built up by interfacing Arduino to PC with a USB link, control with air conditioning to DC connector can be given or battery to begin. Arduino is a firm which plan equipment, μC based packs for building advanced gadgets and intelligent items that would percept be able to and control physical gadgets. It builds up a serial correspondence interface for stacking programs from PC through USB. Underneath records a portion of the essential particulars of this board:
 
@@ -99,12 +102,13 @@ Table [A]: Arduino Uno Specifications (Chanda et al., 2016)
 
 ![](https://a.pololu-files.com/picture/0J7808.600x480.jpg?810c5e85aeb9493d9ec9fed8abe68464)
 
-
-                    Figure[c]: Arduino Uno  CITATION Ard14 \l 1033 (Arduino Uno Front, 2014)
-
+                 Figure[c]: Arduino Uno  CITATION Ard14 \l 1033 (Arduino Uno Front, 2014)
 
 
-                                        ### Ultrasonic Sensor HC-sr04
+
+
+
+ ### Ultrasonic Sensor HC-sr04
 *   This sensor is connected to distinguish the separation of the hindrance from the robot. It utilizes sonar to oversee separation of a question. It initiates non-contact extend recognition and give stable perusing in a simple to utilize bundle. Its range changes from 2 cm to 400 cm or 1'' to 13 feet. Sensor isn't influenced by daylight or dark material however it is hard to recognize the separation from any delicate material like fabric. It is a mix of both ultrasonic transmitter and beneficiary module. Its yield is significantly bothered by Resound flag, so the yield never goes Low if Reverberate isn't gotten. Indeed, even timeout parameters are expected to modify the yield as per the client goals. Its determination is 0.3 cm and trigger info beat width is 10 μS.
 
 |Supply voltage|5 v|
@@ -124,6 +128,10 @@ Table [B]: Ultrasonic Specifications  CITATION Dig16 \l 1033 (Analog Devices, 20
 
                             Figure[d]: Ultrasonic (Ultrasonic front, 2016)
 
+
+
+
+
 ### 5)Make sure that the information you collect are recent enough.
 
 Table 1 Information Collected by various sources.
@@ -135,6 +143,8 @@ Table 1 Information Collected by various sources.
 |3|Sensors|Sensors basic types, their workingprinciple andapplications.Resistive Sensors:Resistive Sensors. Aresistive sensor is a transducer orelectromechanical device that converts amechanical change such as displacement into an electrical signal that can be monitored.|https://www.slideshare.net/_Yasir_/sensorsbasictypes-theirworkingprincipleandapplications|
 |4|Electronicspeedcontroller|ThetermESCstandsforan“electronicspedcontrol isanelectroniccircuit used to change the speed of an electric motor, its route and also to perform asadynamicbrake. These are frequently usedonradio controlledmodelswhichareelectrically powered, with thechangemost frequentlyusedforbrushlessmotors basicallyprovidingan electronicallyproduced3phaseelectricpower low voltage source of energy for the motor. An ESC canbeaseparate unit which lumps intothethrottle receiver control channelorunited into the receiver itself, as is the situation in most toy-grade R/C vehicles. Some R/C producers that connect exclusive hobbyist electronics in their entry-level vehicles, containers or aircraft useinvolvedelectronicsthatcombinethetwo onasolecircuitboard.|https://www.elprocus.com/electronicspeedcontrolescworkingapplications/|
 
+
+
 ### 6)What direct solutions are available for the need statements given for you? List all those solutions with images and brief description with proper citation. 
 
  ![](https://media.wired.com/photos/59267668af95806129f4f861/master/w_582,c_limit/Gita1.jpg)
@@ -142,32 +152,42 @@ Table 1 Information Collected by various sources.
                                         Figure (1):Gita.
  Gita robot can follow us around our things. It is 26 inch tall and it can carry up to 40 pounds cargo in it. It can travel up to bicycle speed. 
 
+
+
 ![](http://www.tuvie.com/wp-content/uploads/grocery-delivering-robot-by-starship-technologies2.jpg)
 
                        Figure [2]:- Star ship robot delivery:
-
 Users can order the robot service through an app – a software program -- on a Smartphone.
+
+
 
 ![](https://www.multirotor.net/images/hero/hero_cargo_robot.jpg)
 
                        Figure [3]:- Cargo Robot G4:
-
 Smart factories versatile flying system with electric gripper
+
+
 
 ![](https://gdb.voanews.com/5818C192-B560-443F-9800-834D94575E6F_cx6_cy10_cw95_w650_r1_s.jpg)
 
                        Figure [4]:- Dispatch:
 It is another U.S. company testing on-demand delivery services using small, self-driving robots.
 
+
+
 ![](https://gdb.voanews.com/F0F9B4DE-8E2D-4A82-A6F1-31A263A803B0_w650_r1_s.jpg)
 
                        Figure [5]:- Marble:
 It has teamed up with Yelp Eat24 to offer food deliveries via a driverless robot.
 
+
+
 ![](https://www.scot-jcb.com/media/1236/jcb-telehandler-540-200.jpg?anchor=center&mode=crop&width=352&height=285)
 
                        Figure (6):crane.
 Cranes can use a combination of simple machine to gain mechanical advantages and      lift objects. The cranes beam is balanced at the fulcrum with a smaller amount of force.
+
+
 
 ### 7)Observe in local market,online market,andvariouslabsofthecollee and in and around yourlocalityto findoutrelevanthintsandideaswhichcanbehelpfulforyourproject.Listoutatleast5suchobservations, for eachobservationgiveabriefdescription with images.
 
