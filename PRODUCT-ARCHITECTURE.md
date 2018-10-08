@@ -6,7 +6,7 @@
   ![](https://user-images.githubusercontent.com/42766475/46546480-ccdf0000-c8e6-11e8-9945-cbdf528cca31.jpg)
 
 ###  CONCEPT-3
-  ![](https://user-images.githubusercontent.com/42766475/46357944-86d63200-c683-11e8-80f0-149a0ae1f0f4.jpeg)
+  ![](https://user-images.githubusercontent.com/42766475/46607069-334d6380-cb1d-11e8-9337-05f5cacc9720.jpg)
 
 ###  CONCEPT-4
   ![](https://user-images.githubusercontent.com/42766475/46546491-d4060e00-c8e6-11e8-81fa-2bdf2374f824.jpg)
