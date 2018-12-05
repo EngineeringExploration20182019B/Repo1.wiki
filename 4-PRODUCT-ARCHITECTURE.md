@@ -76,4 +76,10 @@
 
 
 
+## FLOW CHART 
+![](https://user-images.githubusercontent.com/42766475/49499465-21294080-f894-11e8-83ed-c7e6e25ce556.jpg)
+![](https://user-images.githubusercontent.com/42766475/49499518-461db380-f894-11e8-87ee-9de43090c46d.jpg)
+![](https://user-images.githubusercontent.com/42766475/49499560-60f02800-f894-11e8-98cd-703308b9f0ac.jpg)
+
+
                   
