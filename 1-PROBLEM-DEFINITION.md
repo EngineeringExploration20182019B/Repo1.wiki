@@ -2,9 +2,9 @@
 
 **1. Designers:**  Team 1
 
-**2. Clients:** Team 1
+**2. Clients:** Mentors
 
-**3. Users:** Team 1
+**3. Users:** Industrialist
 
 |**SL.NO**|**This question helps the designer** |**Answers**|**Establish clients objectives/constraints/functions**|
 |-----|-----------------------------------|-------|--------------------------------------------------|
